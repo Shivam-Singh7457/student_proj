@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Faculty Panel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Create Assignment</h2>
+
+<input id="title" placeholder="Title">
+
+<input id="course" placeholder="Course">
+
+<input id="due" type="date">
+
+<textarea id="desc" placeholder="Description"></textarea>
+
+<button onclick="createAssignment()">Create Assignment</button>
+
+</div>
+
+
+<div class="container">
+
+<h2>Student Submissions</h2>
+
+<button onclick="viewSubmissions()">Load Submissions</button>
+
+<div id="submissionList" class="list"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

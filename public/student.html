@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Student Panel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Available Assignments</h2>
+
+<button onclick="loadAssignments()">Load Assignments</button>
+
+<div id="assignmentList" class="list"></div>
+
+</div>
+
+
+<div class="container">
+
+<h2>Submit Assignment</h2>
+
+<input id="student" placeholder="Student Name">
+
+<input id="assignment" placeholder="Assignment Title">
+
+<textarea id="answer" placeholder="Your Answer"></textarea>
+
+<button onclick="submitAssignment()">Submit</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
